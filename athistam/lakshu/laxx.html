@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chocolate Blog</title>
+
+    <!-- Internal CSS (merged) -->
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f7efe5;
+        }
+
+        header {
+            background-color: #4b2e2e;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #6f4e37;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .blog {
+            background-color: white;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .blog img {
+            width: 100%;
+            max-height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .blog h2 {
+            color: #4b2e2e;
+        }
+
+        footer {
+            background-color: #4b2e2e;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Chocolate Blog</h1>
+    <p>Sweet stories of delicious chocolates 🍫</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Types</a>
+    <a href="#">Gallery</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="blog">
+        <h2>Dark Chocolate</h2>
+        <img src="https://media.istockphoto.com/id/1400452697/photo/dark-chocolate-bar-with-cocoa-beans.jpg?s=612x612&w=0&k=20&c=jYDFd-C9kMkZVTTqP53d2C3-XV0RXTEdqPFrL22Tmgo=" alt="Dark Chocolate">
+        <p>
+            Dark chocolate is rich in cocoa and has a deep, intense flavor.
+            It is loved for its health benefits and bold taste.
+        </p>
+    </div>
+
+    <div class="blog">
+        <h2>Milk Chocolate</h2>
+        <img src="https://media.istockphoto.com/id/535414786/photo/homemade-chocolate.jpg?s=612x612&w=0&k=20&c=cexceNGqSnua0rNqE3MNJE-02Cyt0K0hBib7zx2fQ_8=" alt="Milk Chocolate">
+        <p>
+            Milk chocolate is smooth, creamy, and sweet.
+            It is the most popular chocolate enjoyed by all age groups.
+        </p>
+    </div>
+
+    <div class="blog">
+        <h2>White Chocolate</h2>
+        <img src="data:image/jpeg;base64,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" alt="White Chocolate">
+        <p>
+            White chocolate is made from cocoa butter and has a rich,
+            buttery sweetness that melts in your mouth.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Chocolate Blog | Designed by Lakshy</p>
+</footer>
+
+</body>
+</html>
